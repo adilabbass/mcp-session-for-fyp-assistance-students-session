@@ -17,6 +17,8 @@ from dotenv import load_dotenv
 import client as local_client
 import llm_service
 
+import utils.transport
+import utils.session
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
 BRIEF_URI = "fyp://project/brief"
